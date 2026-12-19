@@ -1,4 +1,4 @@
-# Jhoan Sebastian Fernández
+# Jhoan Sebastian Fernandez
 
 Systems Engineering Student | Backend, Cloud Infrastructure & Applied AI
 
